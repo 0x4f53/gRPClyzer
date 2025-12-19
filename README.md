@@ -124,7 +124,7 @@ go run main.go -t 192.168.1.1,192.168.1.2 -p 50051,9090
 
 ```bash
 ❯ go run main.go -h
-Usage of /home/owais/.cache/go-build/8f/8ff149e01b18ab970a927604bfef9ab7bce9cb8395672c9dcd6267a6b04dc51d-d/main:
+Usage:
   -T string
         File containing targets
   -blind
