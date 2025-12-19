@@ -45,6 +45,14 @@ go run main.go -t 192.168.1.1,192.168.1.2 -p 50051,9090
 
 ```bash
 ❯ go run main.go -t localhost -p 8001,8002,8003,8004,8005,8007,8008,8009 -v
+
+    ⢀⡀ ⣏⡱ ⣏⡱ ⡎⠑ ⡇ ⡀⢀ ⣀⣀ ⢀⡀ ⡀⣀
+    ⣑⡺ ⠇⠱ ⠇  ⠣⠔ ⠣ ⣑⡺ ⠴⠥ ⠣⠭ ⠏ 
+- - - - - - - - - - - - - - - - - - -
+ A gRPC Discovery & Security Scanner
+        © 2025 Owais Shaikh
+  github.com/0x4f53 • owais@0x4f.in
+
 [*] Loaded signatures: 18 tokens, 16 service patterns
 
 [*] Scanning 1 targets...

@@ -975,6 +975,8 @@ func main() {
 
 	flag.Parse()
 
+	fmt.Println(banner)
+
 	// 1. Load Signatures
 	sigs, err := LoadSignatures(sigFile)
 	if err != nil {
